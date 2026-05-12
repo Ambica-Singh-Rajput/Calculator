@@ -1,0 +1,28 @@
+body {
+    text-align: center;
+    background-color: bisque;
+}
+
+.calc {
+    border: 3px solid black;
+    display: inline-block;
+    padding: 20px;
+}
+
+#display {
+    width: 250px;
+    height: 40px;
+    margin-bottom: 20px;
+    font-size: 25px;
+}
+
+.buttongroup {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+button {
+    padding: 15px;
+    font-size: 20px;
+}
